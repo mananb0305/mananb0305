@@ -1,6 +1,6 @@
 # Hi, I'm Manan 👋
 
-I build AI platforms and internal tools at Mobiiworld, based in Surat. I also make open-source tools for the Linux desktop.
+I build AI platforms and internal tools at Mobiiworld,Dubai. I also make open-source tools for the Linux desktop.
 
 ## What I work on
 
